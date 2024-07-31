@@ -1,0 +1,1 @@
+![lam-mo-hinh-nha-may](https://lammohinh.com/images/mo-hinh-thiet-bi/mo-hinh-nha-may-2.jpeg)
